@@ -1,0 +1,8 @@
+com\tienda\tienda\model\Categoria.class
+com\tienda\tienda\service\ProductoService.class
+com\tienda\tienda\TiendaApplication.class
+com\tienda\tienda\controller\ConsultaController.class
+com\tienda\tienda\repository\CategoriaRepository.class
+com\tienda\tienda\service\CategoriaService.class
+com\tienda\tienda\repository\ProductoRepository.class
+com\tienda\tienda\model\Producto.class

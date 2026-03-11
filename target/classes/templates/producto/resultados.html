@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultados Producto</title>
+  <link rel="stylesheet" href="/css/main.css"/>
+</head>
+<body>
+<div class="container">
+  <h2>Resultados - Producto <span class="badge" th:text="${modo}"></span></h2>
+  <a href="/producto">⟵ Volver</a>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Existencias</th>
+        <th>Activo</th>
+        <th>Categoría</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr th:each="p : ${resultados}">
+        <td th:text="${p.id}"></td>
+        <td th:text="${p.nombre}"></td>
+        <td th:text="${p.precio}"></td>
+        <td th:text="${p.existencias}"></td>
+        <td th:text="${p.activo}"></td>
+        <!-- A prueba de null: si no hay categoría, muestra '—' -->
+        <td th:text="${p.categoria != null ? p.categoria.descripcion : '—'}"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

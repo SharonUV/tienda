@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultados Categoría</title>
+  <link rel="stylesheet" href="/css/main.css"/>
+</head>
+<body>
+<div class="container">
+  <h2>Resultados - Categoría <span class="badge" th:text="${modo}"></span></h2>
+  <a href="/categoria">⟵ Volver</a>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Descripción</th>
+        <th>Activo</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr th:each="c : ${resultados}">
+        <td th:text="${c.id}"></td>
+        <td th:text="${c.descripcion}"></td>
+        <td th:text="${c.activo}"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

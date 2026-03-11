@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Consulta Producto</title>
+  <link rel="stylesheet" href="/css/main.css"/>
+</head>
+<body>
+<div class="container">
+  <h2>Consulta avanzada de Producto</h2>
+  <form action="/producto/buscar" method="get">
+    <div class="row">
+      <label>Precio mín:
+        <input type="number" step="0.01" name="precioMin" required>
+      </label>
+      <label>Precio máx:
+        <input type="number" step="0.01" name="precioMax" required>
+      </label>
+      <label>Existencias mín:
+        <input type="number" name="existenciasMin" required>
+      </label>
+    </div>
+    <div class="row">
+      <label>Descripción de categoría contiene:
+        <input type="text" name="descripcionCategoria" required>
+      </label>
+      <label>Modo:
+        <select name="modo">
+          <option value="derivado">Derivado</option>
+          <option value="jpql">JPQL</option>
+          <option value="sql">SQL Nativa</option>
+        </select>
+      </label>
+    </div>
+    <button type="submit">Buscar</button>
+  </form>
+</div>
+</body>
+</html>

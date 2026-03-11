@@ -1,0 +1,7 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:20px}
+.container{max-width:1000px;margin:auto}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+input,select{padding:6px 10px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:6px}
+.badge{background:#0a7;color:#fff;padding:2px 6px;border-radius:4px}
